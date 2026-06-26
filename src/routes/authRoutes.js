@@ -1,0 +1,1 @@
+//Su única función es definir el verbo HTTP, el endpoint y delegar la ejecución a los middlewares y controladores correspondientes.
