@@ -1,11 +1,10 @@
 const express = require('express');
 const router = express.Router();
 
-const postController = require('../controllers/postController');
+const userController = require('../controllers/userController');
 const verificarToken = require('../middlewares/authMiddleware');
-const { validarPublicacion } = require('../middlewares/validationMiddleware');
 
-router.get('/', postController.obtenerPublicaciones);
-router.post('/', verificarToken, validarPublicacion, postController.crearPublicacion);
+router.get('/perfil', verificarToken, userController.obtenerPerfil);
+router.put('/perfil', verificarToken, userController.actualizarPerfil);
 
 module.exports = router;
